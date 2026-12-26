@@ -1,0 +1,93 @@
+# Runs in shozed/quire-releases, as .github/workflows/publish.yml. scripts/release.sh of Quire puts it
+# there, so changes belong in Quire's own repository.
+#
+# What that script pushes to a branch release/<version> becomes a release, and the branch goes away. If
+# there is a release for that version already, the files are added to it.
+#
+# Quire looks for updates in the appcast.xml at the top of this repository. This keeps it that of the
+# newest release that has one, so releases that are only for Windows or Linux do not get in the way, and
+# adds the text of the release as what is new. Deleting a release brings back the one before it.
+name: Publish
+
+on:
+  push:
+    branches: ['release/**']
+  release:
+    types: [published, edited, unpublished, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'push'
+      - name: Make the release
+        if: github.event_name == 'push'
+        run: |
+          version=${GITHUB_REF_NAME#release/}
+          if gh release view "$version" >/dev/null 2>&1; then
+            gh release upload "$version" release/files/* --clobber
+            if [ -s release/notes.md ]; then
+              gh release edit "$version" --notes-file release/notes.md
+            fi
+          else
+            gh release create "$version" release/files/* \
+              --title "$version" --notes-file release/notes.md --target main
+          fi
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Take the appcast from the newest release
+        shell: python
+        run: |
+          import json, os, subprocess, sys
+          import xml.etree.ElementTree as ET
+
+          SPARKLE = "http://www.andymatuschak.org/xml-namespaces/sparkle"
+          ET.register_namespace("sparkle", SPARKLE)
+          repo = os.environ["GITHUB_REPOSITORY"]
+
+          def gh(*args):
+              return subprocess.run(["gh", *args], check=True, capture_output=True, text=True).stdout
+
+          releases = [
+              release
+              for release in json.loads(gh("api", f"repos/{repo}/releases?per_page=100"))
+              if not release["draft"] and not release["prerelease"]
+              and any(asset["name"] == "appcast.xml" for asset in release["assets"])
+          ]
+          if not releases:
+              sys.exit("no release has an appcast.xml")
+          newest = max(releases, key=lambda release: release["published_at"])
+          tag = newest["tag_name"]
+
+          root = ET.fromstring(gh("release", "download", tag, "-R", repo, "-p", "appcast.xml", "-O", "-"))
+          item = root.find("channel/item")
+          enclosure = item.find("enclosure")
+          # Whatever the tag was called in the end.
+          file = enclosure.get("url").rsplit("/", 1)[1]
+          enclosure.set("url", f"https://github.com/{repo}/releases/download/{tag}/{file}")
+          if text := (newest["body"] or "").strip():
+              notes = ET.SubElement(item, "description", {f"{{{SPARKLE}}}format": "markdown"})
+              notes.text = text
+          ET.indent(root)
+          ET.ElementTree(root).write("appcast.xml", encoding="utf-8", xml_declaration=True)
+      - name: Put it where Quire looks
+        run: |
+          git add appcast.xml
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update the appcast"
+          git push
+      - name: Remove the branch
+        if: github.event_name == 'push'
+        run: git push origin --delete "$GITHUB_REF_NAME"
