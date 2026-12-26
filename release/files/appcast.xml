@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Quire</title>
+    <item>
+      <title>2027.1.16</title>
+      <pubDate>Sun, 27 Dec 2026 00:56:54 +0100</pubDate>
+      <sparkle:version>2027.1.16</sparkle:version>
+      <sparkle:shortVersionString>2027.1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.16/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="na8KvWgVDbxpcpDZ8QGHo4SQGPNQ/WdZoRzhJ7J3DRnkw8814ItoJlGG0HWSPu8Qu+ZZO8pAxAytZptcPhS1BA==" length="10220354"/>
+    </item>
+  </channel>
+</rss>
