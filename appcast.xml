@@ -10,7 +10,12 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.21/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="lYAWjlM/iO0lwBw63y/dMme9ShhrVL/cE4KulngGP5j2wwimtji09umgxlS8ik8nMArWe0Hc73nCXCjE5iU7Cg==" length="9733133" />
-      <description sparkle:format="markdown"># 2027.1.21</description>
+      <description sparkle:format="markdown"># 2027.1.21
+- Core: Drag-Selecting multiple blocks
+- Core: Update Beta Tester Images
+- Core: To-do lists also being recognised as Tasks
+- Core: &gt; doesn't make a quote.
+- Windows, Linux: Update App Icon</description>
     </item>
   </channel>
 </rss>
