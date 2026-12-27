@@ -10,7 +10,16 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.20/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="uql1RLHukZrK4aG0t8bCL7RYyqdMwkPTTG184q64flF74E7sl5zY7gr7V52GfdInhSP01z5oJOvUTGwxmX/EDQ==" length="9612140" />
-      <description sparkle:format="markdown"># 2027.1.20</description>
+      <description sparkle:format="markdown"># 2027.1.20
+- Core: All OS versions of Quire are now under one branch, this makes building the app way easier
+- Core: Code Blocks now have correct Syntax Highlighting
+- Core: Columns of databases are now drag-able to rearrange them
+- Core: Beta testers now have pictures
+- Core: Multiple blocks are now selectable
+- Core: Bulk Edit Database Entries
+- Windows: Smoother marker in the settings menu
+- Linux: Emoji fonts aren't being recognised by Quire
+- Smaller QoL and Bug Fixes</description>
     </item>
   </channel>
 </rss>
