@@ -3,16 +3,14 @@
   <channel>
     <title>Quire</title>
     <item>
-      <title>2027.1.17</title>
-      <pubDate>Sun, 27 Dec 2026 01:02:44 +0100</pubDate>
-      <sparkle:version>2027.1.17</sparkle:version>
-      <sparkle:shortVersionString>2027.1.17</sparkle:shortVersionString>
+      <title>2027.1.18</title>
+      <pubDate>Sun, 27 Dec 2026 14:47:50 +0100</pubDate>
+      <sparkle:version>2027.1.18</sparkle:version>
+      <sparkle:shortVersionString>2027.1.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.17/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="C5wxkv6LJtevivjn48F2pnBLagritvGuKNJMEVkxDZuKdqeLLguBwxPte4tny+XWp28zw250jDZxzFQckLvtDw==" length="10219459" />
-      <description sparkle:format="markdown"># Version 2027.1.17
-- Several bug fixes
-- Automatic Updates for macOS and Windows</description>
+      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.18/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="Q/umJIfSKOi+E5AWmtpTJfkIDOU3cXy82AHhQ7RDOubN9pIPTwZEUKqGXDndIOpnsi/xk9mgqm/lL5JGeHB8Bg==" length="10218203" />
+      <description sparkle:format="markdown"># 2027.1.18 ;2;13~ - Custom colours for light and dark mode ;2;13~ - several smaller bug fixes</description>
     </item>
   </channel>
 </rss>
