@@ -3,24 +3,17 @@
   <channel>
     <title>Quire</title>
     <item>
-      <title>2027.1.22</title>
-      <pubDate>Sun, 27 Dec 2026 21:13:18 +0100</pubDate>
-      <sparkle:version>2027.1.22</sparkle:version>
-      <sparkle:shortVersionString>2027.1.22</sparkle:shortVersionString>
+      <title>27.1</title>
+      <pubDate>Sun, 27 Dec 2026 22:58:01 +0100</pubDate>
+      <sparkle:version>2700.1.0</sparkle:version>
+      <sparkle:shortVersionString>27.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.22/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="kMGwXCY7z1GwpTN7TQE+jtovktvoXb735Chmp8Pq+xsu845Q4rgBx32bJjSxVDHih97cRnJ9GQUAsYxYRDjKDg==" length="9761950" />
-      <description sparkle:format="markdown"># 2027.1.22
-## Bug Fixes
+      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.23/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="8hLIRCGkUOUyhGxLFEFA64Ryqma7TYyPdubAuFl/9liC3AofOnvbCRFBO4jUhBFapq/Ctr020bw1pT0npmv+Cw==" length="9767125" />
+      <description sparkle:format="markdown">Quire has moved to https://github.com/shozed/quire
 
-- Core: \&lt;br&gt; should no longer be added at the end of a .md file
-- Core: Link to Page doesn't show a page icon
-- Core: When pasting an image, it no longer wants to add a caption
-- Core: Several Optimisations
-
-## Features
-
-- macOS: Quire is now searchable with Spotlight</description>
+- Install this one as always. Quire finds all later ones in the new place by itself.
+- It is Quire 27.1, which comes after 2027.1.22. Versions are shorter now.</description>
     </item>
   </channel>
 </rss>
