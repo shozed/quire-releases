@@ -10,7 +10,8 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.19/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="D/O2ckw+4GnEXBX+g8ljOm1xMYZO8NHn7HtSryiUBXaBWnI6GGtFqE0UUvBYJ+2I2hAQn1KS8xEqaUccq05OAg==" length="10217629" />
-      <description sparkle:format="markdown"># 2027.1.19</description>
+      <description sparkle:format="markdown"># 2027.1.19
+- Add an option to check for updates after booting the app</description>
     </item>
   </channel>
 </rss>
