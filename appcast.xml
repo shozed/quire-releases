@@ -10,7 +10,17 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.22/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="kMGwXCY7z1GwpTN7TQE+jtovktvoXb735Chmp8Pq+xsu845Q4rgBx32bJjSxVDHih97cRnJ9GQUAsYxYRDjKDg==" length="9761950" />
-      <description sparkle:format="markdown"># 2027.1.22</description>
+      <description sparkle:format="markdown"># 2027.1.22
+## Bug Fixes
+
+- Core: \&lt;br&gt; should no longer be added at the end of a .md file
+- Core: Link to Page doesn't show a page icon
+- Core: When pasting an image, it no longer wants to add a caption
+- Core: Several Optimisations
+
+## Features
+
+- macOS: Quire is now searchable with Spotlight</description>
     </item>
   </channel>
 </rss>
