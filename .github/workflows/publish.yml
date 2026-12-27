@@ -2,7 +2,8 @@
 # there, so changes belong in Quire's own repository.
 #
 # What that script pushes to a branch release/<version> becomes a release, and the branch goes away. If
-# there is a release for that version already, the files are added to it.
+# there is a release for that version already, the files are added to it. Should that not begin by itself,
+# Run workflow on the Actions page does it, with that branch chosen.
 #
 # Quire looks for updates in the appcast.xml at the top of this repository. This keeps it that of the
 # newest release that has one, so releases that are only for Windows or Linux do not get in the way, and
@@ -28,9 +29,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-        if: github.event_name == 'push'
+        if: startsWith(github.ref_name, 'release/') && github.event_name != 'release'
       - name: Make the release
-        if: github.event_name == 'push'
+        if: startsWith(github.ref_name, 'release/') && github.event_name != 'release'
         run: |
           version=${GITHUB_REF_NAME#release/}
           if gh release view "$version" >/dev/null 2>&1; then
@@ -89,5 +90,5 @@ jobs:
           git commit -m "update the appcast"
           git push
       - name: Remove the branch
-        if: github.event_name == 'push'
+        if: startsWith(github.ref_name, 'release/') && github.event_name != 'release'
         run: git push origin --delete "$GITHUB_REF_NAME"
