@@ -3,19 +3,14 @@
   <channel>
     <title>Quire</title>
     <item>
-      <title>2027.1.21</title>
-      <pubDate>Sun, 27 Dec 2026 19:54:13 +0100</pubDate>
-      <sparkle:version>2027.1.21</sparkle:version>
-      <sparkle:shortVersionString>2027.1.21</sparkle:shortVersionString>
+      <title>2027.1.22</title>
+      <pubDate>Sun, 27 Dec 2026 21:13:18 +0100</pubDate>
+      <sparkle:version>2027.1.22</sparkle:version>
+      <sparkle:shortVersionString>2027.1.22</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.21/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="lYAWjlM/iO0lwBw63y/dMme9ShhrVL/cE4KulngGP5j2wwimtji09umgxlS8ik8nMArWe0Hc73nCXCjE5iU7Cg==" length="9733133" />
-      <description sparkle:format="markdown"># 2027.1.21
-- Core: Drag-Selecting multiple blocks
-- Core: Update Beta Tester Images
-- Core: To-do lists also being recognised as Tasks
-- Core: &gt; doesn't make a quote.
-- Windows, Linux: Update App Icon</description>
+      <enclosure url="https://github.com/shozed/quire-releases/releases/download/2027.1.22/quire-macOS-arm64.zip" type="application/octet-stream" sparkle:edSignature="kMGwXCY7z1GwpTN7TQE+jtovktvoXb735Chmp8Pq+xsu845Q4rgBx32bJjSxVDHih97cRnJ9GQUAsYxYRDjKDg==" length="9761950" />
+      <description sparkle:format="markdown"># 2027.1.22</description>
     </item>
   </channel>
 </rss>
